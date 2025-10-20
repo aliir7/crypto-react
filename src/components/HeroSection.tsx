@@ -25,7 +25,7 @@ function HeroSection() {
             whileInView={{ x: 0, opacity: 1 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.8 }}
-            className="font-unbounded mt-3 text-[2rem] leading-[4rem] capitalize lg:text-[3.5rem] lg:leading-[5rem]"
+            className="font-unbounded mt-3 text-[2rem] leading-[4rem] capitalize lg:text-[3rem] lg:leading-[5rem]"
           >
             smart and trusted crypto trading platform
           </motion.h1>
@@ -45,7 +45,7 @@ function HeroSection() {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 1 }}
-            className="bg-primary mt-5 flex items-center gap-2 rounded-sm px-5 py-2 pb-3 text-xl transition-all duration-300 hover:bg-white hover:text-black"
+            className="bg-primary mt-5 flex cursor-pointer items-center gap-2 rounded-sm px-5 py-2 pb-3 text-xl transition-all duration-300 hover:bg-white hover:text-black"
           >
             Explore more
             <BsArrowRight />
