@@ -37,6 +37,10 @@ body {
     @apply flex items-center justify-center;
   }
 
+  .wrapper {
+    @apply my-[5%] px-[8%] lg:px-[16%];
+  }
+
   /* navbar section */
   .nav-links {
     @apply relative;

@@ -1,6 +1,7 @@
 import CryptoCoins from "@/components/CryptoCoins";
 import HeroSection from "@/components/HeroSection";
 import Solution from "@/components/Solution";
+import WhyChoose from "@/components/WhyChoose";
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/")({
@@ -12,6 +13,7 @@ function RouteComponent() {
     <>
       <HeroSection />
       <CryptoCoins />
+      <WhyChoose />
       <Solution />
     </>
   );

@@ -88,7 +88,7 @@ function CryptoCoins() {
             transition={{ duration: 0.5, delay: 0.6 }}
             className="text-2xl font-semibold"
           >
-            Featured
+            Featured{" "}
             <span className="text-primary capitalize">crypto coins</span>
           </motion.h3>
           <motion.h2
@@ -158,7 +158,7 @@ function CryptoCoins() {
           className="title py-10 text-center"
         >
           <h3 className="text-2xl font-semibold">
-            Trusted Across Major
+            Trusted Across Major{" "}
             <span className="text-primary font-bold">Crypto Markets</span>
           </h3>
         </motion.div>
