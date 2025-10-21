@@ -1,3 +1,4 @@
+import Banner from "@/components/Banner";
 import CryptoCoins from "@/components/CryptoCoins";
 import HeroSection from "@/components/HeroSection";
 import Solution from "@/components/Solution";
@@ -15,6 +16,7 @@ function RouteComponent() {
       <CryptoCoins />
       <WhyChoose />
       <Solution />
+      <Banner />
     </>
   );
 }
