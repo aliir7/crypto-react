@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import CtaButton from "./ui/CtaButton";
 
 function Banner() {
   return (
@@ -20,6 +21,7 @@ function Banner() {
               more trustworthy experiences
             </p>
           </div>
+          <CtaButton text="Get Now" />
         </motion.div>
       </div>
     </>
