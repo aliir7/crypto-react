@@ -1,3 +1,4 @@
+import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { Outlet, createRootRoute } from "@tanstack/react-router";
 
@@ -10,6 +11,7 @@ function RootComponent() {
     <>
       <Navbar />
       <Outlet />
+      <Footer />
     </>
   );
 }
